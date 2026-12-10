@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+}
+
+@layer components {
+  /* Buttons */
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 cursor-pointer;
+  }
+
+  .btn-primary {
+    @apply btn bg-slate-900 text-white hover:bg-slate-800 active:bg-slate-700;
+  }
+
+  .btn-logout {
+    @apply btn bg-red-600 text-white hover:bg-red-700 active:bg-red-800;
+  }
+
+  .btn-secondary {
+    @apply btn bg-slate-200 text-slate-800 hover:bg-slate-300 active:bg-slate-400;
+  }
+
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700 active:bg-red-800;
+  }
+
+  /* Form Elements */
+  .form-input {
+    @apply w-full px-4 py-2.5 bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-slate-500 focus:border-transparent transition-all duration-200;
+  }
+
+  .form-label {
+    @apply block text-slate-700 font-semibold text-sm mb-2;
+  }
+
+  /* Messages */
+  .error-message {
+    @apply bg-red-50 text-red-700 px-4 py-3 rounded-lg border border-red-200 text-sm font-medium;
+  }
+
+  .success-message {
+    @apply bg-green-50 text-green-700 px-4 py-3 rounded-lg border border-green-200 text-sm font-medium;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-slate-200 p-6 hover:shadow-md transition-shadow duration-200;
+  }
+
+  .card-gradient {
+    @apply rounded-lg border p-6;
+  }
+
+  /* Input Group */
+  .input-group {
+    @apply relative flex items-center;
+  }
+
+  .input-icon {
+    @apply absolute left-4 text-slate-400 text-lg;
+  }
+}

@@ -1,0 +1,15 @@
+python server microservices : path --> (/python-micorservices)
+.venv\Scripts\activate
+python deepface_service.py 
+
+
+backend server :  (backend)
+npm run start
+
+
+
+frontend server : (frontend)
+npm run dev
+
+
+
